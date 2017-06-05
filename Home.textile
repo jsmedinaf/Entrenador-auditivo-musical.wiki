@@ -30,3 +30,173 @@ El sistema coclear permite la transformación de vibraciones acústicas en influ
 El proyecto consiste en utilizar la raspberry pi y el Matrix Creator como interfaz para entrenar el oído musical. La idea es que la persona reproduzca una nota con su voz o con un instrumento musical y le indique al juego que nota cree que esta cantando. Si la nota es correcta el juego se lo hace saber al usuario con el arreglo de leds alumbrando de color azul. El juego cuenta con una interfaz gráfica hecha en Python y en la cual se 
 
 
+# EL CÓDIGO
+<pre><code>
+from scipy.fftpack import fft # FAST FOURIER TRANSFORM LIBRARY
+from scipy.io import wavfile # WAV FILE LIBRARY
+from subprocess import call # TERMINAL COMMANDS
+from tkinter import * # GRAPHIC INTERFACE
+
+global freqUsr
+freqUsr = 0
+freqCal = 0
+#noteUsr = ""
+
+class App:
+  def __init__(self, master):
+    frame = Frame(master)
+    frame2 = Frame(master)
+    frame3 = Frame(master)
+    frame.pack()
+    frame2.pack()
+    frame3.pack()
+    self.namePiano = Label(frame, text="PIANO 4")
+    self.namePiano.pack(side=LEFT)
+    self.slogan = Button(frame, text="DO", command=self.doBttn)
+    self.slogan.pack(side=LEFT)
+    self.do = Button(frame, text="DO#", command= self.doSBttn)
+    self.do.pack(side=LEFT)
+    self.re = Button(frame, text="RE", command= self.reBttn)
+    self.re.pack(side=LEFT)
+    self.reS = Button(frame, text="RE#", command= self.reSBttn)
+    self.reS.pack(side=LEFT)
+    self.mi = Button(frame, text="MI", command= self.miBttn)
+    self.mi.pack(side=LEFT)
+    self.fa = Button(frame, text="FA", command= self.faBttn)
+    self.fa.pack(side=LEFT)
+    self.faS = Button(frame, text="FA#", command= self.faSBttn)
+    self.faS.pack(side=LEFT)
+    self.sol = Button(frame, text="SOL", command= self.solBttn)
+    self.sol.pack(side=LEFT)
+    self.solS = Button(frame, text="SOL#", command= self.solSBttn)
+    self.solS.pack(side=LEFT)
+    self.la = Button(frame, text="LA", command= self.laBttn)
+    self.la.pack(side=LEFT)
+    self.laS = Button(frame, text="LA#", command= self.laSBttn)
+    self.laS.pack(side=LEFT)
+    self.si = Button(frame, text="SI", command= self.siBttn)
+    self.si.pack(side=LEFT)
+    self.nameGuitar = Label(frame2, text="GUITAR")
+    self.nameGuitar.pack(side=LEFT)
+    self.miGuitUp = Button(frame2, text="MI", command = self.miGuitUpBttn)
+    self.miGuitUp.pack(side = LEFT)
+    self.siGuit = Button(frame2, text="SI", command = self.siGuitBttn)
+    self.siGuit.pack(side = LEFT)
+    self.solGuit = Button(frame2, text="SOL", command = self.solGuitBttn)
+    self.solGuit.pack(side = LEFT)
+    self.reGuit = Button(frame2, text="RE", command = self.reGuitBttn)
+    self.reGuit.pack(side = LEFT)
+    self.laGuit = Button(frame2, text="LA", command = self.laGuitBttn)
+    self.laGuit.pack(side = LEFT)
+    self.miGuitDwn = Button(frame2, text="MI", command = self.miGuitDwnBttn)
+    self.miGuitDwn.pack(side = LEFT)
+    self.button = Button(frame3, text="QUIT", fg="red", command=quit)
+    self.button.pack(side=LEFT)
+    self.Go = Button(frame3, text="GO", command= self.goBttn)
+    self.Go.pack(side=LEFT)
+    
+ #self.selected = Label(frame2, text="Nota seleccionada:")
+  #self.selected.pack(side=LEFT)
+   # self.selected = Label(frame2, text=noteUsr)
+    #self.selected.pack(side=LEFT)
+  def miGuitUpBttn(self):
+    global freqUsr
+    freqUsr = 329
+  def siGuitBttn(self):
+    global freqUsr
+    freqUsr = 247
+  def solGuitBttn(self):
+    global freqUsr
+    freqUsr = 196
+  def reGuitBttn(self):
+    global freqUsr
+    freqUsr = 147
+  def laGuitBttn(self):
+    global freqUsr
+    freqUsr = 110
+  def miGuitDwnBttn(self):
+    global freqUsr
+    freqUsr = 82
+## Frecuencias de la cuarta octava
+  def doBttn(self):
+    global freqUsr
+    freqUsr = 261.63
+#    noteUsr = "DO"
+  def doSBttn(self):
+    global freqUsr
+    freqUsr = 277.18
+#    noteUsr = "DO#"
+  def reBttn(self):
+    global freqUsr
+    freqUsr = 293.66
+#    noteUsr = "RE"
+  def reSBttn(self):
+    global freqUsr
+    freqUsr = 311.13
+#    noteUsr = "RE#"
+  def miBttn(self):
+    global freqUsr
+    freqUsr = 329.63  ## TEST
+#    noteUsr = "MI"
+  def faBttn(self):
+    global freqUsr
+    freqUsr = 349.23
+#    noteUsr = "FA"
+  def faSBttn(self):
+    global freqUsr
+    freqUsr = 370
+#    noteUsr = "FA#"
+  def solBttn(self):
+    global freqUsr
+    freqUsr = 392
+#    noteUsr = "SOL"
+  def solSBttn(self):
+    global freqUsr
+    freqUsr = 415.3
+#    noteUsr = "SOL#"
+  def laBttn(self):
+    global freqUsr
+    freqUsr = 440
+#    noteUsr = "LA"
+  def laSBttn(self):
+    global freqUsr
+    freqUsr = 466.16
+#    noteUsr = "LA#"
+  def siBttn(self):
+    global freqUsr
+    freqUsr = 493.88
+#    noteUsr = "SI"
+  def goBttn(self):
+    call(["./micarray_recorder"])
+    call(["sh","./cvrt"])# SH corre un ejecutable en LINUX
+    fs, data = wavfile.read('channel_2.wav') # load the data
+    b=[(ele/2**8.)*2-1 for ele in data] # this is 8-bit track, b is now normalized $
+    c = fft(b) # calculate fourier transform (complex numbers list)
+    d = len(c)/2  # you only need half of the fft list (real signal symmetry)
+    Max = 0
+    for p in range(10, round(d)):
+     if(abs(c[p])>Max):
+      Max = abs(c[p])
+    pMax = 0
+    for p in range(10,round(d)):
+     if(abs(c[p]) == Max):
+      pMax = p
+    freqCal = round(pMax/3.978)
+    final(freqCal)
+    print(freqCal)
+def final(freq):
+ result = abs(freq - freqUsr)
+ print(freq)
+ call(["aplay","channel_2.wav"])
+#print(type(10))
+ if (abs(result) < 10):
+ #print("Bien")
+  call(["./everloop_demo","z","bs"])
+ else:
+#  print("Mal")
+  call(["./everloop_demo"])
+
+root = Tk()
+app = App(root)
+root.mainloop()
+</code></pre>
