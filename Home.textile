@@ -25,6 +25,8 @@ El sistema coclear permite la transformación de vibraciones acústicas en influ
 * Un predominio auditivo del lado derecho. Tomatis sugiere que el oído derecho es el que controla y analiza los sonidos y, por lo tanto, el oído derecho debe ser el oído dominante y principal de los cantantes y músicos.
 
 
-# EL ENTRENADOR 
+# EL ENTRENADOR
+
+El proyecto consiste en utilizar la raspberry pi y el Matrix Creator como interfaz para entrenar el oído musical. La idea es que la persona reproduzca una nota con su voz o con un instrumento musical y le indique al juego que nota cree que esta cantando. Si la nota es correcta el juego se lo hace saber al usuario con el arreglo de leds alumbrando de color azul. El juego cuenta con una interfaz gráfica hecha en Python y en la cual se 
 
 
