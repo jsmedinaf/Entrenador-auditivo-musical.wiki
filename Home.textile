@@ -58,53 +58,11 @@ Frecuencias de la cuarta octava
   def doBttn(self):
     global freqUsr
     freqUsr = 261.63
-#    noteUsr = "DO"
+//  noteUsr = "DO"
 </code></pre>
-  def doSBttn(self):
-    global freqUsr
-    freqUsr = 277.18
-#    noteUsr = "DO#"
-  def reBttn(self):
-    global freqUsr
-    freqUsr = 293.66
-#    noteUsr = "RE"
-  def reSBttn(self):
-    global freqUsr
-    freqUsr = 311.13
-#    noteUsr = "RE#"
-  def miBttn(self):
-    global freqUsr
-    freqUsr = 329.63  ## TEST
-#    noteUsr = "MI"
-  def faBttn(self):
-    global freqUsr
-    freqUsr = 349.23
-#    noteUsr = "FA"
-  def faSBttn(self):
-    global freqUsr
-    freqUsr = 370
-#    noteUsr = "FA#"
-  def solBttn(self):
-    global freqUsr
-    freqUsr = 392
-#    noteUsr = "SOL"
-  def solSBttn(self):
-    global freqUsr
-    freqUsr = 415.3
-#    noteUsr = "SOL#"
-  def laBttn(self):
-    global freqUsr
-    freqUsr = 440
-#    noteUsr = "LA"
-  def laSBttn(self):
-    global freqUsr
-    freqUsr = 466.16
-#    noteUsr = "LA#"
-  def siBttn(self):
-    global freqUsr
-    freqUsr = 493.88
-#    noteUsr = "SI"
-  def goBttn(self):
+  
+Transformada de Fourier
+<pre><code>   
     call(["./micarray_recorder"])
     call(["sh","./cvrt"])# SH corre un ejecutable en LINUX
     fs, data = wavfile.read('channel_2.wav') # load the data
@@ -122,19 +80,16 @@ Frecuencias de la cuarta octava
     freqCal = round(pMax/3.978)
     final(freqCal)
     print(freqCal)
+</code></pre>
+
+Comparacion
+<pre><code>   
 def final(freq):
  result = abs(freq - freqUsr)
  print(freq)
  call(["aplay","channel_2.wav"])
-#print(type(10))
  if (abs(result) < 10):
- #print("Bien")
-  call(["./everloop_demo","z","bs"])
+ call(["./everloop_demo","z","bs"])
  else:
-#  print("Mal")
-  call(["./everloop_demo"])
-
-root = Tk()
-app = App(root)
-root.mainloop()
+ call(["./everloop_demo"])
 </code></pre>
