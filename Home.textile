@@ -1,13 +1,27 @@
-# ENTRENADOR AUDITIVO MUSICAL
+**ENTRENADOR AUDITIVO MUSICAL**
 
 **PRESENTADO POR: JUAN SEBASTIÁN MEDINA y
                   ANDRÉS FELIPE PEDRAZA** //
-Hola
 
 
 
 
+*DESCRIPCIÓN*
 
+El oído musical es considerado una destreza importante por todos los pedagogos, tanto para el futuro músico profesional como para el estudiante que tiene un enfoque amateur. Es evidente que la música, que es un arte basado en la escucha, precisa un desarrollo especializado de la función auditiva. Aún se conoce poco sobre los procesos de percepción, integración y creación en el aprendizaje musical, pero haciendo una comparación con el lenguaje se cree que tales procesos deben ser similares. Así, pues, existiría un reconocimiento primario de las propiedades acústicas de cada nota, como tono, duración, timbre e intensidad. Un siguiente paso sería la Integración, mediante el procesamiento de las relaciones tonales, que comprendería la discriminación del lugar de cada nota en la escala, de la melodía (notas consecutivas), de la armonía (notas simultáneas) y del ritmo (secuencia temporal de las notas). Vemos, pues, que el oído cumple un papel fundamental en este proceso. Algunos autores han clasificado los sujetos, dependiendo de sus capacidades musicales relacionadas con el oído; los dividen en cuatro categorías:
+
+Personas "musicales" sin conocimientos musicales teóricos ni instrumentales.
+Músicos profesionales pero sin conocimientos musicales teóricos ni de la notación musical (músicos "de oído").
+Músicos amateurs con conocimientos musicales teóricos e instrumentales y músicos profesionales altamente cualificados.
+Aquellos con ausencia de una mínima musicalidad, que no son capaces de reproducir más o menos correctamente, silbando ni cantando, una simple canción.
+La música está compuesta de dos elementos básicos: el ritmo y la melodía. El oído interno, que es la parte sensorial del oído, parece haber sido concebido para la integración de la música. El sistema vestibular controla el equilibrio y los movimientos corporales. También permite la integración de movimientos que forman el ritmo de la música. Gracias al sistema vestibular la música parece tener impacto sobre el cuerpo.
+
+El sistema coclear permite la transformación de vibraciones acústicas en influjos nerviosos y, por lo tanto, permite la percepción de la melodía. Un oído musical debe saber cómo percibir y analizar cada una de las partes del espectro de frecuencias con el máximo de velocidad y precisión. El análisis óptimo de la música comprende:
+
+Una curva ascendente hasta las frecuencias de 3000-4000 Hz estabilizándose a este nivel y una leve caída en las frecuencias más altas.
+Una "selectividad auditiva" abierta, que es la habilidad para analizar y comparar sonidos de distintas frecuencias, así como la habilidad para determinar la dirección de la variación, es decir, si un tono es más alto o más bajo que otro.
+Una espacialización auditiva precisa, que es la habilidad para identificar la fuente de sonido en el espacio que lo rodea.
+Un predominio auditivo del lado derecho. Tomatis sugiere que el oído derecho es el que controla y analiza los sonidos y, por lo tanto, el oído derecho debe ser el oído dominante y principal de los cantantes y músicos.
 
 
 
