@@ -53,29 +53,13 @@ class App:
     self.slogan = Button(frame, text="DO", command=self.doBttn)
 </code></pre>
   
-  def miGuitUpBttn(self):
-    global freqUsr
-    freqUsr = 329
-  def siGuitBttn(self):
-    global freqUsr
-    freqUsr = 247
-  def solGuitBttn(self):
-    global freqUsr
-    freqUsr = 196
-  def reGuitBttn(self):
-    global freqUsr
-    freqUsr = 147
-  def laGuitBttn(self):
-    global freqUsr
-    freqUsr = 110
-  def miGuitDwnBttn(self):
-    global freqUsr
-    freqUsr = 82
-## Frecuencias de la cuarta octava
+Frecuencias de la cuarta octava
+<pre><code>
   def doBttn(self):
     global freqUsr
     freqUsr = 261.63
 #    noteUsr = "DO"
+</code></pre>
   def doSBttn(self):
     global freqUsr
     freqUsr = 277.18
