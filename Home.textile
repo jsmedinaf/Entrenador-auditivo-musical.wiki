@@ -31,6 +31,9 @@ El proyecto consiste en utilizar la raspberry pi y el Matrix Creator como interf
 
 
 # EL CÓDIGO
+
+A continuación se muestra el código principal del sistema. El código está en Phython. Para la interfaz gráfica, debe utilizarse Python 3.
+
 <pre><code>
 from scipy.fftpack import fft # FAST FOURIER TRANSFORM LIBRARY
 from scipy.io import wavfile # WAV FILE LIBRARY
@@ -38,6 +41,7 @@ from subprocess import call # TERMINAL COMMANDS
 from tkinter import * # GRAPHIC INTERFACE
 </code></pre>
 
+Con las siguientes líneas de código creamos los frames para la interfaz. Dicha interfaz lleva un botón para cada nota.
 
 <pre><code>
 class App:
@@ -53,7 +57,8 @@ class App:
     self.slogan = Button(frame, text="DO", command=self.doBttn)
 </code></pre>
   
-Frecuencias de la cuarta octava
+Mediante el siguiente código se definen las frecuencias de cada nota.
+
 <pre><code>
   def doBttn(self):
     global freqUsr
@@ -61,7 +66,8 @@ Frecuencias de la cuarta octava
 //  noteUsr = "DO"
 </code></pre>
   
-Transformada de Fourier
+Ahora utilizando el archivo "./micarray_recorder" se efectúa la grabación y se le aplica la transformada rápida de Fourier  para discretizar la señal. Para poder aplicar la fft fue necesario convertir los archivos de .raw a .wav corriendo cvrt.txt mediante call(["sh","./cvrt"]). Mediante éste código también ubicamos el pico de mayor energía y lo asignamos en pMax, que es la nota que vamos a comparar.
+
 <pre><code>   
     call(["./micarray_recorder"])
     call(["sh","./cvrt"])# SH corre un ejecutable en LINUX
@@ -82,7 +88,8 @@ Transformada de Fourier
     print(freqCal)
 </code></pre>
 
-Comparacion
+Ahora comparamos la frecuencia de la nota grabada con la nota seleccionada por el usuario en la interfaz. Se maneja un margen de error en la frecuencia no mayor a 10 Hz. Luego llamamos "./everloop_demo" para encender la matriz de leds que indicará con color azul si la nota es correcta o con color rojo en caso contrario.
+
 <pre><code>   
 def final(freq):
  result = abs(freq - freqUsr)
