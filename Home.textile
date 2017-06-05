@@ -36,12 +36,10 @@ from scipy.fftpack import fft # FAST FOURIER TRANSFORM LIBRARY
 from scipy.io import wavfile # WAV FILE LIBRARY
 from subprocess import call # TERMINAL COMMANDS
 from tkinter import * # GRAPHIC INTERFACE
+</code></pre>
 
-global freqUsr
-freqUsr = 0
-freqCal = 0
-#noteUsr = ""
 
+<pre><code>
 class App:
   def __init__(self, master):
     frame = Frame(master)
@@ -53,52 +51,8 @@ class App:
     self.namePiano = Label(frame, text="PIANO 4")
     self.namePiano.pack(side=LEFT)
     self.slogan = Button(frame, text="DO", command=self.doBttn)
-    self.slogan.pack(side=LEFT)
-    self.do = Button(frame, text="DO#", command= self.doSBttn)
-    self.do.pack(side=LEFT)
-    self.re = Button(frame, text="RE", command= self.reBttn)
-    self.re.pack(side=LEFT)
-    self.reS = Button(frame, text="RE#", command= self.reSBttn)
-    self.reS.pack(side=LEFT)
-    self.mi = Button(frame, text="MI", command= self.miBttn)
-    self.mi.pack(side=LEFT)
-    self.fa = Button(frame, text="FA", command= self.faBttn)
-    self.fa.pack(side=LEFT)
-    self.faS = Button(frame, text="FA#", command= self.faSBttn)
-    self.faS.pack(side=LEFT)
-    self.sol = Button(frame, text="SOL", command= self.solBttn)
-    self.sol.pack(side=LEFT)
-    self.solS = Button(frame, text="SOL#", command= self.solSBttn)
-    self.solS.pack(side=LEFT)
-    self.la = Button(frame, text="LA", command= self.laBttn)
-    self.la.pack(side=LEFT)
-    self.laS = Button(frame, text="LA#", command= self.laSBttn)
-    self.laS.pack(side=LEFT)
-    self.si = Button(frame, text="SI", command= self.siBttn)
-    self.si.pack(side=LEFT)
-    self.nameGuitar = Label(frame2, text="GUITAR")
-    self.nameGuitar.pack(side=LEFT)
-    self.miGuitUp = Button(frame2, text="MI", command = self.miGuitUpBttn)
-    self.miGuitUp.pack(side = LEFT)
-    self.siGuit = Button(frame2, text="SI", command = self.siGuitBttn)
-    self.siGuit.pack(side = LEFT)
-    self.solGuit = Button(frame2, text="SOL", command = self.solGuitBttn)
-    self.solGuit.pack(side = LEFT)
-    self.reGuit = Button(frame2, text="RE", command = self.reGuitBttn)
-    self.reGuit.pack(side = LEFT)
-    self.laGuit = Button(frame2, text="LA", command = self.laGuitBttn)
-    self.laGuit.pack(side = LEFT)
-    self.miGuitDwn = Button(frame2, text="MI", command = self.miGuitDwnBttn)
-    self.miGuitDwn.pack(side = LEFT)
-    self.button = Button(frame3, text="QUIT", fg="red", command=quit)
-    self.button.pack(side=LEFT)
-    self.Go = Button(frame3, text="GO", command= self.goBttn)
-    self.Go.pack(side=LEFT)
-    
- #self.selected = Label(frame2, text="Nota seleccionada:")
-  #self.selected.pack(side=LEFT)
-   # self.selected = Label(frame2, text=noteUsr)
-    #self.selected.pack(side=LEFT)
+</code></pre>
+  
   def miGuitUpBttn(self):
     global freqUsr
     freqUsr = 329
