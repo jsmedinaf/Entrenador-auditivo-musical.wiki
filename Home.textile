@@ -104,6 +104,6 @@ def final(freq):
 # DIAGRAMAS
 
 En la siguiente figura se puede ver el diagrama del proyecto.
-!http://subefotos.com/ver/?ca45329832d9e5936ffe5d92b5f83560o.jpg!
+!https://fotos.subefotos.com/ca45329832d9e5936ffe5d92b5f83560o.jpg!
 
 
