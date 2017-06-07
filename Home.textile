@@ -27,7 +27,11 @@ El sistema coclear permite la transformación de vibraciones acústicas en influ
 
 # EL ENTRENADOR
 
-El proyecto consiste en utilizar la raspberry pi y el Matrix Creator como interfaz para entrenar el oído musical. La idea es que la persona reproduzca una nota con su voz o con un instrumento musical y le indique al juego que nota cree que esta cantando. Si la nota es correcta el juego se lo hace saber al usuario con el arreglo de leds alumbrando de color azul. El juego cuenta con una interfaz gráfica hecha en Python y en la cual se 
+El proyecto consiste en utilizar la raspberry pi y el Matrix Creator como interfaz para entrenar el oído musical. La idea es que la persona reproduzca una nota con su voz o con un instrumento musical y le indique al juego que nota cree que esta cantando. Si la nota es correcta el juego se lo hace saber al usuario con el arreglo de leds alumbrando de color azul. El juego cuenta con una interfaz gráfica hecha en Python y en la cual se puede escoger la nota a cantar para que el arreglo de leds del Matrix Creator muestre color rojo si es incorrecta la nota cantada y de azul si es correcta.
+
+En el siguiente link se puede ver una imagen de la interfaz lograda:
+http://subefotos.com/ver/?aa6e3aaa735e9cc35c9e48e7a43da41do.png
+ 
 
 
 # EL CÓDIGO
