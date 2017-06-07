@@ -103,7 +103,9 @@ def final(freq):
 
 # DIAGRAMAS
 
-En la siguiente figura se puede ver el diagrama del proyecto.
+En la siguiente figura se puede ver el diagrama de flujo del proyecto.
 !https://fotos.subefotos.com/ca45329832d9e5936ffe5d92b5f83560o.jpg!
+!https://fotos.subefotos.com/ae9d659f16541c3b0a56e7a9c96002e1o.jpg!
+!https://fotos.subefotos.com/c1298a605fe3447174f8d170ef3c3094o.jpg!
 
 
