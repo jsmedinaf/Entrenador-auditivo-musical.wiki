@@ -103,6 +103,7 @@ def final(freq):
 
 # DIAGRAMAS
 
-En la siguiente figura se puede ver el diagrama del proyecto.!https://drive.google.com/drive/u/1/my-drive!
+En la siguiente figura se puede ver el diagrama del proyecto.
+!https://drive.google.com/drive/u/1/my-drive!
 
 
