@@ -92,7 +92,7 @@ Ahora utilizando el archivo "./micarray_recorder" se efectúa la grabación y se
 La evaluación directa de esa fórmula requiere O(n²) operaciones aritméticas. Mediante un algoritmo FFT se puede obtener el mismo resultado con sólo O(n log n) operaciones. En general, dichos algoritmos dependen de la factorización de "n" pero, al contrario de lo que frecuentemente se cree, existen FFTs para cualquier n, incluso con n primo.
 La idea que permite esta optimización es la descomposición de la transformada a tratar en otras más simples y éstas a su vez hasta llegar a transformadas de 2 elementos donde k puede tomar los valores 0 y 1. Una vez resueltas las transformadas más simples hay que agruparlas en otras de nivel superior que deben resolverse de nuevo y así sucesivamente hasta llegar al nivel más alto. Al final de este proceso, los resultados obtenidos deben re-ordenarse.
 
-!https://en.wikipedia.org/wiki/Fast_Fourier_transform#/media/File:FFT_of_Cosine_Summation_Function.png!
+!https://fotos.subefotos.com/b55242bd76a4726094981ed89c42d000o.png!
 
 Ahora comparamos la frecuencia de la nota grabada con la nota seleccionada por el usuario en la interfaz. Se maneja un margen de error en la frecuencia no mayor a 10 Hz. Luego llamamos "./everloop_demo" para encender la matriz de leds que indicará con color azul si la nota es correcta o con color rojo en caso contrario.
 
